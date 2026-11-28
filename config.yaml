@@ -1,2 +1,2 @@
 routes:
-  /save: '@itrocks/save'
+  /save: .
